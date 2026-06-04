@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>gabut</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="shortcut icon" href="logomarhas.png" type="image/x-icon">
+    <style>
+        footer {
+            background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+            color: white;
+        }
+
+        .navbar-brand img {
+            height: 50px;
+        }
+
+        .logo-container {
+            font-size: 2.5rem;
+            font-weight: bold;
+            line-height: 1;
+        }
+        .social-link {
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .social-link:hover {
+            color: #ffd700;
+            transform: translateX(8px);
+        }
+
+        .nav-tabs .nav-link {
+            border: none;
+            padding: 12px 24px;
+            font-weight: 500;
+        }
+
+        .nav-tabs .nav-link.active {
+            background-color: #0d6efd;
+            color: white;
+            border-radius: 8px;
+        }
+
+
+.fs-4:hover {
+   transform: scale(1.08) translateY(-8px);
+   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+    </style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center">
+                <img src="logomarhas.png" alt="Logo" class="logo me-2">
+                <span class="fw-bold text-success">SMK MARHAS MARGAHAYU</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+                    <li class="nav-item ms-3">
+                        <a class="btn btn-warning text-black fw-bold px-4" href="register.html">Daftar</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+  <!--bawah navbar-->
+  <section class="bg-primary text-white py-5 px-5">
+    <div class="container mt-5 mb-5" id="beranda">
+      <div class="row">
+        <div class="col-12 col-md-6">
+          <h4 class="mb-3 mt-3">PROGRAM KEAHLIAN PPLG</h4>
+          <h4 class="mb-3 mt-3">SMK MARHAS</h4>
+          <p class="">Membangun masa depan di dunia teknelogi</p>
+          <button class="btn btn-warning fw-bold"><a class="nav-link" href="#program">Lihat Kurikulum</a></button>
+          <button class="btn btn-outline-light"><a class="nav-link" href="register.html">Daftar Sekarang</a></button>
+        </div>
+
+        <div class="col-12 col-md-6 mt-3">
+          <img src="Screenshot 2026-05-07 113608.png" alt="" class="img-fluid" width="400">
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="bg-secondary p-2">
+    <div class="container">
+      <div class="text-center">
+        <img src="Telkom_Indonesia_logo.png" alt="" width="50" height="40">
+        <img src="Logo_Axioo_Baru.png" alt="" width="50" height="30">
+      </div>
+    </div>
+  </section>
+
+  <!--karya siswa-->
+  <div class="container" id="program">
+    <div class="row justify-content-evenly g-5">
+
+      <!-- HTML -->
+      <div class="col-6 col-sm-4 col-md-2 col-lg-1 skill-box d-flex flex-column align-items-center pt-4"><i class="fs-4">
+        <img src="Frame 12.png" alt="HTML" class="skill-icon mb-3 icon" style="width: 60px;"></i>
+        <p class="fw-bold mb-0 text-center" style="white-space: nowrap;">HTML</p>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="col-6 col-sm-4 col-md-2 col-lg-1 skill-box d-flex flex-column align-items-center pt-4">
+        <i class="fs-4">
+        <img src="Frame 14.png" alt="JavaScript" class="skill-icon mb-3" style="width: 60px;"></i>
+        <p class="fw-bold mb-0 text-center" style="white-space: nowrap;">JAVA SCRIPT</p>
+      </div>
+
+      <!-- css -->
+      <div class="col-6 col-sm-4 col-md-2 col-lg-1 skill-box d-flex flex-column align-items-center pt-4">
+        <i class="fs-4">
+        <img src="Frame 13.png" alt="JavaScript" class="skill-icon mb-3" style="width: 60px;"></i>
+        <p class="fw-bold mb-0 text-center" style="white-space: nowrap;">CSS</p>
+      </div>
+
+      <!-- figma -->
+      <div class="col-6 col-sm-4 col-md-2 col-lg-1 skill-box d-flex flex-column align-items-center pt-4">
+        <i class="fs-4">
+        <img src="Frame 15.png" alt="JavaScript" class="skill-icon mb-3" style="width: 60px;"></i>
+        <p class="fw-bold mb-0 text-center" style="white-space: nowrap;">Figma</p>
+      </div>
+
+      <!-- android -->
+      <div class="col-6 col-sm-4 col-md-2 col-lg-1 skill-box d-flex flex-column align-items-center pt-4">
+        <i class="fs-4">
+        <img src="Frame 16.png" alt="JavaScript" class="skill-icon mb-3" style="width: 60px;"></i>
+        <p class="fw-bold mb-0 text-center" style="white-space: nowrap;">Android</p>
+      </div>
+
+      <!-- iot -->
+      <div class="col-6 col-sm-4 col-md-2 col-lg-1 skill-box d-flex flex-column align-items-center pt-4">
+        <i class="fs-4">
+        <img src="Frame 17.png" alt="JavaScript" class="skill-icon mb-3" style="width: 60px;"></i>
+        <p class="fw-bold mb-0 text-center" style="white-space: nowrap;">IOT</p>
+      </div>
+
+      <!-- laravel -->
+      <div class="col-6 col-sm-4 col-md-2 col-lg-1 skill-box d-flex flex-column align-items-center pt-4">
+        <i class="fs-4">
+        <img src="Frame 18.png" alt="JavaScript" class="skill-icon mb-3" style="width: 60px;"></i>
+        <p class="fw-bold mb-0 text-center" style="white-space: nowrap;">Laravel</p>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!--card-->
+  <div class="container">
+    <div class="row">
+      <div class="col col-md-4 p-4 ">
+        <div class="card" style="width: 18rem 20rem; border-color: #EEEEF8; background-color: #EEEEF8">
+          <img src="download.png" class="card-img-top" alt="...">
+          <div class="card-body pt-5">
+            <h5 class="card-title">Produk keunggulan</h5>
+            <p class="card-text">Kami menyiapkan produk unggulan yang
+              terbaik untuk anda</p>
+            <a href="preview.html" class="btn btn-outline-dark ">View All Item</a>
+          </div>
+        </div>
+      </div>
+      <div class="col col-md-8 ">
+        <div class="row">
+          <div class="col col-md-6 p-3">
+            <div class="card" style="width: 18rem">
+              <img src="Screenshot 2026-06-03 073338.png" class="card-img-top" alt="..." width="100 px" height="150px" />
+              <div class="card-body">
+                <h5 class="card-title">Sistem Register Facebook</h5>
+                <p class="card-text">
+                  Cara Membuat Desain UI Card yang ramah Pengguna </br>
+                  By: PPLG</br>
+                  ★★★★☆
+                </p>
+                <a href="preview4.html" class="btn btn-dark">Preview</a>
+              </div>
+            </div>
+          </div>
+          <div class="col col-md-6 p-3">
+            <div class="card" style="width: 18rem">
+              <img src="Screenshot 2026-06-03 073436.png" class="card-img-top" alt="..." width="100 px" height="150 px" />
+              <div class="card-body">
+                <h5 class="card-title">Aplikasi Sistem UI/UX</h5>
+                <p class="card-text">
+                  Cara Membuat Desain UI Card yang ramah Pengguna </br>
+                  By: PPLG</br>
+                  ★★★★☆
+                </p>
+                <a href="preview1.html" class="btn btn-dark">Preview</a>
+              </div>
+            </div>
+          </div>
+          <div class="col col-md-6 p-3">
+            <div class="card" style="width: 18rem">
+              <img src="Screenshot 2026-06-03 080032.png" class="card-img-top" alt="..." width="100 px" height="150 px" />
+              <div class="card-body">
+                <h5 class="card-title">Aplikasi Sistem Dashboard</h5>
+                <p class="card-text">
+                  Cara Membuat Desain UI Card yang ramah Pengguna </br>
+                  By: PPLG</br>
+                  ★★★★☆
+                </p>
+                <a href="preview3.html" class="btn btn-dark">Preview</a>
+              </div>
+            </div>
+          </div>
+          <div class="col col-md-6 p-3">
+            <div class="card" style="width: 18rem">
+              <img src="Screenshot 2026-06-03 075940.png" class="card-img-top" alt="..." width="100 px" height="150 px" />
+              <div class="card-body ">
+                <h5 class="card-title">sistem register</h5>
+                <p class="card-text">
+                  Cara Membuat Desain UI Card yang ramah Pengguna </br>
+                  By: PPLG</br>
+                  ★★★★☆
+                </p>
+                <a href="preview2.html" class="btn btn-dark">Preview</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--pengembangan perangkat lunak dan gim-->
+  <section class="py-4">
+        <div class="container" id="tentang">
+            <div class="row align-items-center g-3">
+                
+                <div class="col-lg-7">
+                    <div class="row g-1">
+                        
+                        <div class="col-6">
+                            <img src="kelas1.png" 
+                                 class="img-fluid rounded" alt="Kegiatan 1">
+                        </div>
+                        <div class="col-6">
+                            <img src="kelas2.png" 
+                                 class="img-fluid rounded" alt="Kegiatan 2">
+                        </div>
+                        <div class="col-6">
+                            <img src="kelas3.png" 
+                                 class="img-fluid rounded" alt="Kegiatan 3">
+                        </div>
+                        <div class="col-6">
+                            <img src="kelas4.png" 
+                                 class="img-fluid rounded" alt="Kegiatan 4">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-3">Pengembangan perangkat lunak dan gim</h2>
+                    <p>
+                        Jurusan Teknik komputer dan Informatika membekali siswa/i dengan pengetahuan, 
+                        kemampuan dan keterampilan dalam dunia komputer dan informatika seperti : 
+                        merakit komputer dan mengoperasikan komputer, membuat program aplikasi dan 
+                        menguasai bahasa pemrograman, membuat website, membuat aplikasi mobile android 
+                        dan beriwawasaha disemua bidang komputer.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+  <!--lokasi-->
+  <div class="container my-5" id="lokasi">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+
+        <!-- Judul dan Alamat -->
+        <div class="text-center mb-4">
+          <h2 class="fw-bold mb-3" style="color: #2c3e50;">Lokasi Kami</h2>
+          <p class="text-muted text-center" style="font-size: 1.05rem; line-height: 1.8;">
+            Jl. Terusan Kopo No.385/299, Margahayu Sel., Kec. Margahayu, <br>
+            Kabupaten Bandung, Jawa Barat 40226
+          </p>
+        </div>
+
+        <div class="ratio ratio-16x9 rounded shadow">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9419.222464744049!2d107.56679290592123!3d-6.9744560984191075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68eed478753375%3A0x4c0d27e8b815d111!2sSMK%20Marhas%20Margahayu%20(SMK%20Pusat%20Keunggulan)!5e0!3m2!1sid!2sid!4v1779185767317!5m2!1sid!2sid"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+<footer class="py-5 mt-5">
+        <div class="container">
+            <div class="row gy-5">
+              
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <span class="logo-container me-3">&lt;&gt;</span>
+                        <h3 class="mb-0 fw-bold">PPLG</h3>
+                    </div>
+                    <p class="mb-0 fs-5">
+                        Pengembangan Perangkat Lunak dan Gim
+                    </p>
+                </div>
+
+                <!-- Kontak -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="mb-3">Kontak</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <i class="bi bi-telephone-fill me-2"></i> +62 12345678910
+                        </li>
+                        <li class="mb-3">
+                            <i class="bi bi-geo-alt-fill me-2"></i>
+                            Jl. Terusan Kopo ,<br>
+                            Desa Margahayu tengah, Kecamatan cicalengka,<br>
+                            Kabupaten Bandung, Provinsi Jawa Barat,indonesia
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill me-2"></i>
+                 welll@gmail.com
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Navigasi -->
+                <div class="col-lg-2 col-md-6" id="kontak">
+                    <h5 class="mb-3">Navigasi</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#beranda" class="text-white text-decoration-none">Beranda</a></li>
+                        <li class="mb-2"><a href="#tentang" class="text-white text-decoration-none">Profil</a></li>
+                        <li class="mb-2"><a href="#program" class="text-white text-decoration-none">Karya Siswa</a></li>
+                        <li class="mb-2"><a href="#kontak" class="text-white text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <!-- Ikuti Kami -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="mb-3">Ikuti Kami</h5>
+                    <div class="d-flex flex-column gap-3">
+                        <a href="https://www.facebook.com/people/smk-marhas-margahayu/100068956913880/#" class="social-link">
+                              <img src="Logo_de_Facebook.png" alt="" width="30" height="30">
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://www.instagram.com/marhasupdate/" class="social-link">
+                              <img src="instagram (1).png" alt="" width="30" height="30">
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://www.tiktok.com/@marhasupdate" class="social-link">
+                              <img src="tiktok.png" alt="" width="30" height="30">
+                            <span>TikTok</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+    </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>

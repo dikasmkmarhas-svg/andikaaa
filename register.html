@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK MARHAS MARGAHAYU - Pendaftaran</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="logomarhas.png" type="image/x-icon">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        
+        .navbar-brand img {
+            height: 50px;
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('register1.png');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        .form-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin-top: -50px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .btn-kirim {
+            background-color: #22c55e;
+            border: none;
+            padding: 12px 30px;
+        }
+
+        .btn-batal {
+            background-color: #9ca3af;
+            border: none;
+            padding: 12px 30px;
+        }
+
+        .logo {
+            width: 60px;
+            height: 60px;
+        }
+
+        .social-vertical {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .social-vertical a {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+        }
+
+                .nav-tabs .nav-link {
+            border: none;
+            padding: 12px 24px;
+            font-weight: 500;
+        }
+
+        .nav-tabs .nav-link.active {
+            background-color: #0d6efd;
+            color: white;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center">
+                <img src="logomarhas.png" alt="Logo" class="logo me-2">
+                <span class="fw-bold text-success">SMK MARHAS MARGAHAYU</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html#kontak">Kontak</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html#program">Program</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html#tentang">Tentang</a></li>
+                    <li class="nav-item ms-3">
+                        <a class="btn btn-warning text-black fw-bold px-4" href="register.
+                        html">Daftar</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg d-flex align-items-center">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="text-center text-white mb-5">
+                        <h1 class="display-4 fw-bold">MULAI MASA DEPAN<br><span class="text-warning">GEMILANG
+                                DISINI</span></h1>
+                        <p class="lead">Selamat Datang Di Portal Resmi Pendaftaran Peserta Didik Baru<br>(PPDB)
+                            BinaPrestasi Sekolah</p>
+                    </div>
+
+                    <!-- Form Card -->
+                    <div class="form-card p-4 mx-auto" style="max-width: 900px;">
+                        <form>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <label class="form-label">Nama Lengkap (Sesuai dengan akta kelahiran)</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-person"></i></span>
+                                            <input type="text" class="form-control" placeholder="Nama Lengkap">
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Tempat Lahir</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-geo-alt"></i></span>
+                                            <input type="text" class="form-control" placeholder="Tempat Lahir">
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Alamat Lengkap</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-house"></i></span>
+                                            <input type="text" class="form-control" placeholder="Alamat Lengkap">
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Jenis Kelamin</label>
+                                        <div class="d-flex gap-4">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="jk" id="perempuan">
+                                                <label class="form-check-label" for="perempuan">Perempuan</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="jk" id="laki">
+                                                <label class="form-check-label" for="laki">Laki - Laki</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <label class="form-label">NIS</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-card-text"></i></span>
+                                            <input type="text" class="form-control" placeholder="Nomor Induk Siswa">
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Tanggal Lahir</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-calendar"></i></span>
+                                            <input type="date" class="form-control">
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Asal Sekolah</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-school"></i></span>
+                                            <input type="text" class="form-control" placeholder="Asal Sekolah">
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Agama</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-book"></i></span>
+                                            <select class="form-select">
+                                                <option value="">Pilih Agama</option>
+                                                <option>Islam</option>
+                                                <option>Kristen</option>
+                                                <option>Katolik</option>
+                                                <option>Hindu</option>
+                                                <option>Buddha</option>
+                                                <option>Konghucu</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="d-flex gap-3 justify-content-end mt-4">
+                                <button type="button" class="btn btn-kirim text-white fw-bold">Kirim</button>
+                                <button type="button" class="btn btn-batal text-white fw-bold">Batal</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <img src="logomarhas.png" alt="Logo" class="mb-3">
+                    <p><strong>Teknik Permesinan</strong><br>pengembangan Perangkat Lunak dan Gim</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Kontak</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-telephone"></i> +62 12345678910</li>
+                        <li><i class="bi bi-geo-alt"></i> Jl. Terusan Kopo No. 385/299, RT.04/RW.06, Desa Margahayu
+                            Selatan</li>
+                        <li><i class="bi bi-envelope"></i> WEllo@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Navigasi</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="bootstrap.html#eranda" class="text-white text-decoration-none">Beranda</a></li>
+                        <li class="mb-2"><a href="bootstrap.html#tentang" class="text-white text-decoration-none">Profil</a></li>
+                        <li class="mb-2"><a href="bootstrap.html#program" class="text-white text-decoration-none">Karya Siswa</a></li>
+                        <li class="mb-2"><a href="bootstrap.html#kontak" class="text-white text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Ikuti Kami</h5>
+                    <div class="social-vertical mt-3">
+                        <a href="https://www.facebook.com/people/smk-marhas-margahayu/100068956913880/#"><i class="bi bi-facebook fs-4"></i> Facebook</a>
+                        <a href="https://www.instagram.com/marhasupdate/"><i class="bi bi-instagram fs-4"></i> Instagram</a>
+                        <a href="https://www.tiktok.com/@marhasupdate"><i class="bi bi-tiktok fs-4"></i> TikTok</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

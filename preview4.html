@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPDB SMK MARHAS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="logomarhas.png" type="image/x-icon">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .navbar-brand img {
+            height: 50px;
+        }
+
+        .nav-link.active {
+            color: #0d6efd !important;
+            border-bottom: 3px solid #0d6efd;
+        }
+
+        .preview-container {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+
+                .social-vertical {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .social-vertical a {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+
+ <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center">
+                <img src="logomarhas.png" alt="Logo" class="logo me-2">
+                <span class="fw-bold text-success">SMK MARHAS MARGAHAYU</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html#kontak">Kontak</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html#program">Program</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html#tentang">Tentang</a></li>
+                    <li class="nav-item ms-3">
+                        <a class="btn btn-warning text-black fw-bold px-4" href="register.html">Daftar</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container py-4">
+
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">karya siswa</li>
+                <li class="breadcrumb-item active">Aplikasi Sistem UI/UX</li>
+            </ol>
+        </nav>
+
+        <h1 class="display-6 fw-bold mb-4">Kelas UI/UX</h1>
+
+        <!-- Tab Navigation -->
+        <ul class="nav nav-tabs mb-4" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="description-tab" data-bs-toggle="tab" data-bs-target="#description"
+                    type="button">Description</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="preview-tab" data-bs-toggle="tab" data-bs-target="#preview"
+                    type="button">Preview</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="comments-tab" data-bs-toggle="tab" data-bs-target="#comments"
+                    type="button">Comments</button>
+            </li>
+        </ul>
+
+        <div class="row">
+            <div class="col-lg-7">
+                <div class="tab-content">
+
+                    <!-- DESCRIPTION TAB -->
+                    <div class="tab-pane fade show active" id="description">
+                        <div class="preview-container">
+                            <img src="Screenshot 2026-06-03 073338.png" alt="Facebook Login Preview"
+                                class="img-fluid rounded facebook-mockup">
+                        </div>
+                        <div class="card mt-4">
+                            <div class="card-body">
+                                <h5 class="card-title">Tentang Project</h5>
+                                <p>Digital product catalog designs are designed with neat and attractive card layouts to
+                                    display a variety of product or service options more professionally. Each product is
+                                    arranged using a combination of colors, images, icons, and brief information so
+                                    users can easily view product details. The structured layout creates a modern and
+                                    uncluttered appearance. Furthermore, the use of interactive buttons, category
+                                    labels, and additional visual elements helps increase user engagement with the
+                                    displayed products. This type of design is often used on online learning websites,
+                                    digital stores, marketplaces, and course platforms because it can display multiple
+                                    products on a single page while maintaining user comfort. With an attractive and
+                                    informative display, users will more easily find the products they want and feel
+                                    more comfortable exploring the page's contents.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="preview">
+                    </div>
+
+                    <div class="tab-pane fade" id="comments">
+                    </div>
+                </div>
+            </div>
+
+            <!--Product Info -->
+            <div class="col-lg-5">
+                <div class="product-card p-4 mb-4">
+                    <h5 class="fw-bold">Product</h5>
+                    <p class="text-muted">
+                        Product UI/UX (User Interface and User Experience) is the discipline of design that determines how a digital product looks, feels, and functions. While often grouped together, they represent two distinct phases of the product development lifecycle.
+                    </p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="https://www.figma.com/proto/1AuI912FWZxrDvaGRf4sFr/ANDIKA-ANWARUDIN_XPPLG1_UJIKOM?node-id=0-1&t=84pXnz5ksIKUewdu-1" class="btn btn-warning text-white flex-fill">View demo</a>
+                        <a href="#" class="btn btn-primary flex-fill">Download</a>
+                    </div>
+                </div>
+
+                <!-- Creator Info -->
+                <div class="card mb-4">
+                    <div class="card-body d-flex align-items-center gap-3">
+                        <img src="download.jpg" class="rounded-circle" alt="Andika" width="50px" height="50px">
+                        <div>
+                            <h6 class="mb-0"></h6>
+                            <small class="text-muted">Siswa SMK Marhas<br>Angkatan - 1</small>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-white">
+                        <a href="#" class="btn btn-primary w-100">View Portfolio</a>
+                    </div>
+                </div>
+
+                <!-- Product Information -->
+                <div class="card">
+                    <div class="card-body">
+                        <h6 class="fw-bold">Product Information</h6>
+                        <table class="table table-borderless table-sm">
+                            <tr>
+                                <td class="text-muted">Last Update</td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <td class="text-muted">Published</td>
+                                <td>08 Mei 2026</td>
+                            </tr>
+                            <tr>
+                                <td class="text-muted">Tag</td>
+                                <td><span class="badge bg-info">Laravel</span> <span class="badge bg-info">Sistem
+                                        Informasi</span></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Footer -->
+    <footer class="bg-primary text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <img src="logomarhas.png" alt="Logo" class="mb-3">
+                    <p><strong>Teknik Permesinan</strong><br>pengembangan Perangkat Lunak dan Gim</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Kontak</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-telephone"></i> +62 12345678910</li>
+                        <li><i class="bi bi-geo-alt"></i> Jl. Terusan Kopo No. 385/299, RT.04/RW.06, Desa Margahayu
+                            Selatan</li>
+                        <li><i class="bi bi-envelope"></i> well@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Navigasi</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="bootstrap.html#eranda" class="text-white text-decoration-none">Beranda</a></li>
+                        <li class="mb-2"><a href="bootstrap.html#tentang" class="text-white text-decoration-none">Profil</a></li>
+                        <li class="mb-2"><a href="bootstrap.html#program" class="text-white text-decoration-none">Karya Siswa</a></li>
+                        <li class="mb-2"><a href="bootstrap.html#kontak" class="text-white text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Ikuti Kami</h5>
+                    <div class="social-vertical mt-3">
+                        <a href="https://www.facebook.com/people/smk-marhas-margahayu/100068956913880/#"><i class="bi bi-facebook fs-4"></i> Facebook</a>
+                        <a href="https://www.instagram.com/marhasupdate/"><i class="bi bi-instagram fs-4"></i> Instagram</a>
+                        <a href="https://www.tiktok.com/@marhasupdate"><i class="bi bi-tiktok fs-4"></i> TikTok</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
